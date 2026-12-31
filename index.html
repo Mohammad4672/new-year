@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى رُبى ❤️ | سنة 2027</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ color:#fff1fa;
+ text-align:center;
+ font-family:'Cairo',sans-serif;
+ background:radial-gradient(ellipse at top,#48245f,#211333 48%,#100a1d);
+ overflow-x:hidden;
+}
+h1{font-size:clamp(55px,12vw,90px);font-weight:800;margin:20px 0;color:#ff9bce}
+h2{font-size:clamp(27px,7vw,42px);color:#ffd0eb}
+p{line-height:2;color:#eee0f3;font-size:17px}
+.hero{
+ min-height:100vh;display:flex;flex-direction:column;
+ justify-content:center;align-items:center;padding:25px;
+}
+.eyebrow{letter-spacing:2px;color:#e6c9ff;font-size:13px}
+.heart{font-size:55px;color:#ff8fc8;animation:beat 1.5s infinite}
+@keyframes beat{50%{transform:scale(1.2)}}
+button{
+ border:1px solid #f6b6df;
+ background:linear-gradient(120deg,#bd68ae,#7656b8);
+ color:white;padding:14px 27px;border-radius:30px;
+ font-family:inherit;font-size:15px;cursor:pointer;margin-top:20px
+}
+section{padding:65px 18px}
+.panel{
+ max-width:720px;margin:auto;padding:35px 24px;
+ border:1px solid #ffffff25;border-radius:25px;
+ background:#ffffff0c;box-shadow:0 15px 55px #0004
+}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px 0}
+.unit{min-width:70px;padding:15px;border-radius:15px;background:#ffffff12;border:1px solid #ffffff25}
+.unit strong{display:block;font:30px Arial;color:white}
+.unit small{font:11px Arial;color:#e3c4f3}
+#countMessage{color:#ffd1e9;font-size:20px}
+.letter{white-space:pre-line;text-align:right;line-height:2.3;font-size:17px;min-height:180px}
+.signature{color:#ffb5dc;font-size:22px;margin-top:22px}
+.gift{font-size:75px;cursor:pointer;display:inline-block;animation:float 3s infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+#giftMessage{display:none;color:#ffe0f1;line-height:2.2;font-size:18px;margin-top:20px}
+.promise{font-size:clamp(22px,5vw,30px);line-height:2;color:#ffe0f1}
+footer{padding:35px;color:#bca5cb;font-size:12px}
+.hidden{opacity:0;transform:translateY(25px);transition:1s}
+.hidden.show{opacity:1;transform:none}
+.floating{position:fixed;bottom:-30px;pointer-events:none;animation:rise 6s linear forwards}
+@keyframes rise{to{transform:translateY(-110vh);opacity:0}}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+ <div class="eyebrow">عالم صغير صنعته خصيصاً إلك</div>
+ <div class="heart">♡</div>
+ <h1>إلى رُبى</h1>
+ <p>سنة جديدة، وبداية جديدة، وإنتِ بعدِك أجمل شي بحياتي. ❤️</p>
+ <button onclick="document.getElementById('newyear').scrollIntoView({behavior:'smooth'})">
+ افتحي مفاجأتك يا حبيبتي ✨
+ </button>
+</header>
+
+<section id="newyear">
+ <div class="panel hidden">
+  <div class="eyebrow">بداية فصل جديد من حكايتنا</div>
+  <h2>أهلاً بعام 2027 ✨</h2>
+  <p>سنة جديدة بتبلّش، وأمنيتي إنك تضلّي معي بكل تفاصيلها.</p>
+  <div class="countdown">
+   <div class="unit"><strong id="days">00</strong><small>يوم</small></div>
+   <div class="unit"><strong id="hours">00</strong><small>ساعة</small></div>
+   <div class="unit"><strong id="minutes">00</strong><small>دقيقة</small></div>
+   <div class="unit"><strong id="seconds">00</strong><small>ثانية</small></div>
+  </div>
+  <div id="countMessage">نحو سنة جديدة سوا ❤️</div>
+ </div>
+</section>
+
+<section>
+ <div class="panel hidden">
+  <div class="eyebrow">رسالة من قلبي لقلبك</div>
+  <h2>إلى حبيبتي رُبى 💌</h2>
+  <div class="letter" id="letter"></div>
+  <div class="signature">بحبك، محمد ❤️</div>
+ </div>
+</section>
+
+<section>
+ <div class="panel hidden">
+  <div class="eyebrow">مفاجأة صغيرة إلك</div>
+  <h2>في شي ناطرك 🎁</h2>
+  <p>اكبسي على الهدية وشوفي شو مخبّيلك قلبي.</p>
+  <div class="gift" onclick="openGift()">🎁</div>
+  <div id="giftMessage">
+   لو فيّي غلّفلك هدية وأعطيكي ياها، كنت غلّفتلك كل السعادة اللي بتستاهليها. بتمنالك سنة مليانة فرح وراحة بال ونجاحات وأحلام تتحقق. وبتمّنى كون حدّك بكل لحظة حلوة وصعبة. ❤️
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="panel hidden">
+  <div class="eyebrow">وعدي إلك بهالسنة</div>
+  <div class="promise">
+   سنة جديدة، ونفس البنت، ونفس الحب…<br>
+   وألف ذكرى جديدة بدنا نعيشها سوا. ❤️
+  </div>
+  <p>
+   بتمنّى نضحك أكتر، نحب أكتر، نتخطّى كل الصعوبات سوا، ونضل نختار بعض كل يوم.
+  </p>
+  <div class="heart">♥</div>
+  <h2>كل سنة وإنتِ حبيبتي يا رُبى!</h2>
+  <p>25 نيسان 2025 ❤️ بداية أجمل حكاية بحياتي.</p>
+ </div>
+</section>
+
+<footer>كل شي هون خصوصي لرُبى ❤️ · 2027</footer>
+
+<script>
+// العد التنازلي
+const target=new Date(2027,0,1,0,0,0).getTime();
+
+function updateCountdown(){
+ let diff=target-Date.now();
+
+ if(diff<=0){
+  ['days','hours','minutes','seconds'].forEach(id=>{
+   document.getElementById(id).textContent='00';
+  });
+  document.getElementById('countMessage').textContent=
+  'وصلت سنتنا الجديدة! كل سنة وإنتِ حبيبتي! 🎆';
+  return;
+ }
+
+ let d=Math.floor(diff/86400000);diff%=86400000;
+ let h=Math.floor(diff/3600000);diff%=3600000;
+ let m=Math.floor(diff/60000);diff%=60000;
+ let s=Math.floor(diff/1000);
+
+ document.getElementById('days').textContent=d;
+ document.getElementById('hours').textContent=h;
+ document.getElementById('minutes').textContent=m;
+ document.getElementById('seconds').textContent=s;
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+// الرسالة
+const message=`رُبى حبيبتي،
+
+مع بداية سنة جديدة، بدي قلك قديش إنتِ غالية على قلبي، وقديش وجودك بحياتي بيخلّي كل شي أحلى.
+
+من وقت ما دخلتي حياتي، صار للأيام طعم تاني، وصارت التفاصيل الصغيرة تعنيلي أكتر. ضحكتك، صوتك، حكيك، وحتى أبسط لحظاتنا سوا، كلّها أشياء ما بدي إياها تنتهي.
+
+ما بعرف شو مخبّيلنا هالسنة، بس بعرف شو بتمنّى: نضل سوا، نضحك سوا، نحقق أحلامنا، ونتخطّى كل شي صعب إيد بإيد.
+
+بتمنالك سنة تشبه قلبك، مليانة فرح ونجاح وراحة بال، ونحقق فيها كل أمنياتك.
+
+وبدي تعرفي شغلة، مهما مرقوا سنين ومهما بلّشت أعوام جديدة، رح ضلّ مبسوط إنو قصتي وصلَتني لإلك.
+
+كل سنة وإنتِ حبيبتي، وكل سنة وإنتِ أجمل أشيائي انشالله يا قلبي هيدي السنة
+رح نحتفل بنجاحك وتخرجك يا احلى محامية بالدنيا. ❤️`;
+
+let typed=false;
+
+function typeLetter(){
+ if(typed)return;
+ typed=true;
+ let i=0;
+ const el=document.getElementById('letter');
+ const timer=setInterval(()=>{
+  el.textContent=message.slice(0,i++);
+  if(i>message.length)clearInterval(timer);
+ },30);
+}
+
+// الهدية
+function openGift(){
+ document.getElementById('giftMessage').style.display='block';
+ for(let i=0;i<20;i++)setTimeout(makeHeart,i*100);
+}
+
+// قلوب متحركة
+function makeHeart(){
+ const h=document.createElement('div');
+ h.className='floating';
+ h.textContent=['♡','♥','💗','✨'][Math.floor(Math.random()*4)];
+ h.style.left=Math.random()*100+'vw';
+ h.style.fontSize=(15+Math.random()*22)+'px';
+ document.body.appendChild(h);
+ setTimeout(()=>h.remove(),6500);
+}
+setInterval(()=>{if(Math.random()>.35)makeHeart()},1500);
+
+// ظهور الأقسام تدريجياً
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('show');
+   if(entry.target.querySelector('#letter'))typeLetter();
+  }
+ });
+},{threshold:.18});
+
+document.querySelectorAll('.hidden').forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
